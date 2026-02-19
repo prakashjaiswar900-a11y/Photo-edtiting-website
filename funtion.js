@@ -243,7 +243,7 @@ reset.addEventListener("click", () => {
 download.addEventListener("click", () => {
     console.log("helo")
     const link = document.createElement("a")
-    link.download = ""
     link.href = canvas.toDataURL()
+    link.download = ""
     link.click() 
 })
